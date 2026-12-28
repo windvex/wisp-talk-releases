@@ -14,10 +14,10 @@
 
 WispTalk is a private messenger built on Vexanium. Your Vexanium account is your identity: no phone number needed.
 
-- **Encrypted chats and groups.** Messages, photos, voice notes and files, with link previews and chat folders.
+- **Encrypted chats and groups.** Messages, photos, voice notes and files, with link previews, chat folders and live location.
 - **Voice and video calls.** One-to-one and group calls.
-- **Gifts and Coins.** Send animated gifts in chats, calls and live streams.
-- **Live.** Go live and watch others, with comments and hearts.
+- **Gifts and Coins.** Send animated gifts in chats, calls and live streams. Top up with VEX from your wallet or straight from an exchange.
+- **Live.** Go live and watch others, bring guests on camera, battle another host, and browse by topic.
 - **Verified accounts.** A blue check for creators and brands that prove their TikTok, X, YouTube or website.
 - **Light and dark.** Choose the appearance you prefer.
 
